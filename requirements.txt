@@ -1,0 +1,8 @@
+pandas
+numpy
+scipy
+statsmodels
+linearmodels
+wbgapi
+matplotlib
+tabulate
