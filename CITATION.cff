@@ -3,9 +3,9 @@ message: "If you use this code or data, please cite it as below."
 title: "Replication materials: carbon intensity and banking stability after the Paris Agreement"
 type: software
 authors:
-  - family-names: Arora
-    given-names: Himanshu
-    affiliation: "Centre for Rural Development and Technology, Indian Institute of Technology Delhi"
+  - family-names: Dhingra
+    given-names: Shraiya
+    affiliation: "Research Scholar, JIMS Rohini"
 license: MIT
 version: "1.0.0"
 date-released: "2026-12-02"
